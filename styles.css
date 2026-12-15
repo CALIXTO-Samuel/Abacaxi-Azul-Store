@@ -16,3 +16,8 @@
 .contact-card-blue>a:hover{opacity:.82}
 @media(max-width:700px){.floating-contact{right:13px;bottom:14px}.floating-contact a{height:48px}.float-instagram{width:48px}.float-whatsapp{padding:0 15px}.products-grid{padding-bottom:75px}}
 @media(prefers-reduced-motion:reduce){.product-card,.product-image img,.floating-contact a{transition:none}}
+
+/* Ícones oficiais em SVG nos atalhos flutuantes */
+.floating-contact svg{display:block;width:25px;height:25px;flex:0 0 auto}
+.float-instagram svg{width:25px;height:25px}
+.float-whatsapp svg{width:23px;height:23px}
