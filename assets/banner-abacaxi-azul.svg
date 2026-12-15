@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Abacaxi Azul — Moda Feminina</title><desc id="desc">Identidade visual em azul-turquesa com abacaxi e nome Abacaxi Azul.</desc>
+<rect width="1200" height="420" fill="#fff"/>
+<g fill="none" stroke="#80cfd4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M535 82 Q550 30 574 10 Q577 42 596 65 Q612 25 638 16 Q629 55 620 83 Q651 49 680 55 Q660 82 632 103"/>
+<path d="M570 75 Q540 62 522 45 Q526 80 554 101 M615 75 Q645 60 662 39"/>
+</g>
+<path d="M575 86 C535 95 520 133 535 170 C549 209 585 239 600 251 C615 239 651 209 665 170 C680 133 665 95 625 86 C615 83 607 91 600 103 C593 91 585 83 575 86Z" fill="#8bd3d6"/>
+<path d="M547 124 L653 211 M535 155 L631 237 M568 96 L671 184 M653 112 L548 213 M674 155 L574 245" stroke="#fff" stroke-width="8" opacity=".9"/>
+<text x="600" y="345" text-anchor="middle" fill="#80cbd1" font-family="cursive" font-size="112" font-style="italic">Abacaxi Azul</text>
+<text x="600" y="400" text-anchor="middle" fill="#62696b" font-family="Georgia,serif" font-size="27" letter-spacing="20">MODA FEMININA</text>
+</svg>
